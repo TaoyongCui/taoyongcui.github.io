@@ -67,7 +67,18 @@ redirect_from:
   <section class="section section-pale" id="publications" aria-labelledby="publications-title">
     <div class="container">
       <div class="section-heading"><h2 id="publications-title">Selected Publications</h2><p>Scientific world models, generalization, and reliable atomistic simulation.</p></div>
-      <div class="publication-list"><article class="publication">
+      <div class="publication-list"><article class="publication" id="visnet-pima">
+      <a class="publication-image" href="https://www.biorxiv.org/content/10.64898/2026.03.18.712561v1.abstract" target="_blank" rel="noopener" aria-label="Read Enhancing non-local interaction modeling for ab initio biomolecular calculations and simulations with ViSNet-PIMA">
+        <img src="{{ '/assets/homepage/img/visnet-pima-overview.jpg' | relative_url }}" alt="ViSNet-PIMA modeling local and non-local interactions for biomolecular simulations" loading="lazy" width="1524" height="662">
+      </a>
+      <div class="publication-copy">
+        <p class="publication-venue">Nature Machine Intelligence · 2026</p>
+        <h3>Enhancing non-local interaction modeling for ab initio biomolecular calculations and simulations with ViSNet-PIMA</h3>
+        <p class="publication-authors"><strong>Taoyong Cui</strong>, Zihan Wang, Zhengyang Wang, Xin Sun, Tong Wang</p>
+        <p class="publication-summary">Physics-informed multipole aggregation for modeling non-local interactions in ab initio biomolecular calculations and simulations.</p>
+        <div class="publication-links"><a class="paper-card__link" href="https://www.biorxiv.org/content/10.64898/2026.03.18.712561v1.abstract" rel="noopener" target="_blank">Read paper <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article><article class="publication">
       <a class="publication-image" href="https://arxiv.org/abs/2610.13912" target="_blank" rel="noopener" aria-label="Read RSI-Anything: Unlocking Recursive Self-Improvement with World Models">
         <img src="{{ '/assets/homepage/img/rsi-overview.png' | relative_url }}" alt="RSI-Anything overview: world-model predictions and interaction feedback enable recursive self-improvement across domains" loading="lazy" width="3884" height="1618">
       </a>
