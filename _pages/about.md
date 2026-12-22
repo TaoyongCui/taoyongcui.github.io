@@ -20,7 +20,7 @@ redirect_from:
         <p class="hero-description">I study AI for Physics, World Models, and Recursive Self-Improvement (RSI) to understand physical and scientific systems and advance scientific discovery.</p>
         <div class="hero-actions">
           <a class="button" href="https://scholar.google.com/citations?user=_8vmQn0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" href="https://github.com/TaoyongCui" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="https://github.com/Gen-Verse" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
           <a class="hero-email" href="mailto:cty21@tsinghua.org.cn">Email <span aria-hidden="true">↗</span></a>
         </div>
       </div>
